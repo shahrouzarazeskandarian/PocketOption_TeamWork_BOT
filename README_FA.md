@@ -1,6 +1,6 @@
 # PocketOption TeamWork BOT
 
-🇬🇧 English (Current Page) | 🇮🇷 [Persian Version](README_FA.md)
+🇮🇷 فارسی (صفحه فعلی) | 🇬🇧 [English Version](README.md)
 
 ---
 
