@@ -1,165 +1,159 @@
+---
+
 # 🚀 PocketOption TeamWork BOT
 
-### استراتژی هوشمند | زمان‌بندی دقیق | مدیریت و نظارت تیمی
+### Smart Strategy | Precise Timing | Team Management & Supervision
 
-به دنیای معاملات خودکار با **PocketOption TeamWork BOT** خوش آمدید.
+Welcome to **PocketOption TeamWork BOT**.
 
-ما فقط یک نرم‌افزار معاملاتی ارائه نمی‌کنیم؛ بلکه یک سیستم معاملاتی مدیریت‌شده را معرفی می‌کنیم که در آن استراتژی، تنظیمات، زمان‌بندی و نظارت بر جلسات معاملاتی اهمیت ویژه‌ای دارند.
+We offer more than just automated trading software. We introduce a managed trading system where strategy, configurations, session scheduling, and direct team supervision play an important role.
 
-هدف ما این است که شما پیش از خرید، عملکرد سیستم را از نزدیک مشاهده کنید و سپس با آگاهی تصمیم بگیرید.
-
----
-
-# 🎁 تست رایگان قبل از خرید!
-
-## قبل از پرداخت حتی یک دلار، عملکرد سیستم را خودتان ببینید!
-
-**ما برای هر مشتری یک جلسه اجرای آزمایشی کاملاً رایگان برگزار می‌کنیم.**
-
-در این جلسه:
-
-- ✅ یک جلسه اجرای آزمایشی رایگان برای شما برگزار می‌شود.
-- ✅ کارشناسان تیم ما مستقیماً بر اجرای سیستم نظارت می‌کنند.
-- ✅ عملکرد ربات و نتایج معاملات را مشاهده خواهید کرد.
-- ✅ تنظیمات و زمان‌بندی جلسه توسط تیم ما تعیین می‌شود.
-- ✅ برای تست هیچ پرداخت اولیه‌ای لازم نیست.
-- ✅ در صورت عدم رضایت، هیچ تعهدی برای خرید ندارید.
-
-**اگر عملکرد سیستم و نتایج جلسه آزمایشی برای شما رضایت‌بخش بود، می‌توانید خرید خود را انجام دهید.**
-
-ما ترجیح می‌دهیم ابتدا عملکرد سیستم را ببینید و سپس درباره خرید تصمیم بگیرید.
+Our goal is simple: let you experience the system before making a purchase decision.
 
 ---
 
-# ⚙️ امکانات و ویژگی‌ها
+# 🎁 FREE TRIAL BEFORE YOU BUY!
 
-- 🤖 اجرای خودکار استراتژی معاملاتی
-- 📊 طراحی‌شده برای معاملات باینری آپشن یک‌دقیقه‌ای
-- 🎯 تنظیمات استراتژی مدیریت‌شده توسط تیم ما
-- ⏱️ زمان‌بندی اختصاصی جلسات معاملاتی
-- 🔐 سیستم دسترسی با کلید اختصاصی
-- 🖥️ رابط کاربری گرافیکی و ساده
-- 💻 ارائه نسخه اجرایی ویندوز (EXE)
-- 🎛️ کنترل فعال‌سازی و توقف جلسات
-- 📡 قابلیت اتصال به سیستم مدیریت مرکزی
+## See the system in action before paying a single dollar!
 
----
+**We offer every prospective customer ONE completely FREE trial session.**
 
-# ⭐ تفاوت TeamWork چیست؟
+During your trial session:
 
-**قدرت سیستم فقط در خود ربات نیست؛ ترکیب استراتژی، تنظیمات و زمان‌بندی است که اهمیت دارد.**
+- ✅ One free trial session for each customer.
+- ✅ Direct supervision by our team members.
+- ✅ Observe the bot's operation and trading results.
+- ✅ Trading configurations and session timing are managed by our team.
+- ✅ No upfront payment is required.
+- ✅ No obligation to purchase if you are not satisfied.
 
-در این سیستم، تیم ما مسئولیت مدیریت و تعیین موارد زیر را بر عهده دارد:
+**If you are satisfied with the system's performance and the results of your trial session, you can proceed with your purchase.**
 
-- تنظیمات استراتژی معاملاتی
-- زمان‌بندی جلسات
-- تنظیم محدودیت‌های مارتینگل
-- تعیین چارچوب مدیریت ریسک
-- نظارت بر اجرای جلسات معاملاتی
-
-مارتینگل بدون مدیریت صحیح می‌تواند زیان‌های سنگینی ایجاد کند و حتی باعث از دست رفتن کل موجودی حساب شود.
-
-به همین دلیل، تنظیمات و محدودیت‌های معاملاتی باید با دقت مدیریت شوند.
-
-### شما ربات را اجرا می‌کنید؛ ما استراتژی و تنظیمات را مدیریت می‌کنیم.
+We believe you should experience the system first and make your decision afterward.
 
 ---
 
-# 💰 قیمت و شرایط استفاده
+# ⚙️ Features
 
-## 🇮🇷 ویژه هم‌وطنان عزیز در ایران
-
-### ۷ میلیون تومان
-
-یک ماه استفاده از ربات به همراه نظارت و پشتیبانی تیم ما.
-
-## 🌍 ویژه مشتریان سایر کشورها
-
-### ۱۰۰ دلار آمریکا (USD)
-
-یک ماه استفاده از ربات به همراه نظارت و پشتیبانی تیم ما.
-
-### خدمات ارائه‌شده در دوره یک‌ماهه
-
-- دسترسی اختصاصی به نرم‌افزار
-- کلید فعال‌سازی اختصاصی
-- زمان‌بندی و مدیریت جلسات معاملاتی توسط تیم ما
-- نظارت مستقیم تیم در جلسات هماهنگ‌شده
-- پشتیبانی و راهنمایی در طول یک ماه
-
-**قبل از خرید، یک جلسه تست رایگان برای ارزیابی عملکرد سیستم در اختیار شما قرار می‌گیرد.**
-
-پس از پایان دوره یک‌ماهه، برای ادامه استفاده باید دسترسی تمدید شود.
+- 🤖 Automated trading strategy execution
+- 📊 Designed for one-minute binary options trading
+- 🎯 Trading configurations managed by our team
+- ⏱️ Scheduled trading sessions
+- 🔐 Dedicated activation key system
+- 🖥️ Simple graphical user interface
+- 💻 Windows executable application (EXE)
+- 🎛️ Session activation and deactivation control
+- 📡 Connection capability to a central management system
 
 ---
 
-# 🛒 مراحل دریافت و خرید
+# ⭐ What Makes TeamWork Different?
 
-۱. از طریق ایمیل با ما تماس بگیرید.
+**The strength of the system is not just the bot itself. It is the combination of strategy, configurations, and timing that matters.**
 
-۲. برای دریافت جلسه تست رایگان هماهنگ کنید.
+Our team manages and determines:
 
-۳. زمان جلسه آزمایشی را با تیم ما مشخص کنید.
+- Trading strategy configurations
+- Trading session scheduling
+- Martingale settings and limitations
+- Risk management parameters
+- Supervision of scheduled trading sessions
 
-۴. در زمان تعیین‌شده آنلاین شوید و به سیستم متصل شوید.
+Martingale without proper management can lead to substantial losses and may even result in the loss of the entire trading balance.
 
-۵. اجرای آزمایشی را با نظارت مستقیم تیم ما مشاهده کنید.
+That is why trading configurations and limitations must be managed carefully.
 
-۶. در صورت رضایت از عملکرد سیستم، هزینه یک ماه استفاده را پرداخت کنید.
-
-۷. پس از تأیید پرداخت، دسترسی اختصاصی شما فعال خواهد شد.
-
----
-
-# 🛠️ نظارت و پشتیبانی مشتریان
-
-یکی از ویژگی‌های مهم TeamWork، نظارت مستقیم تیم ما بر جلسات معاملاتی هماهنگ‌شده است.
-
-در طول دوره یک‌ماهه:
-
-- زمان‌بندی جلسات توسط تیم ما انجام می‌شود.
-- تنظیمات معاملاتی طبق استراتژی تعیین می‌شوند.
-- دسترسی و مدت مجاز استفاده مدیریت می‌شود.
-- مشتری می‌تواند از راهنمایی و پشتیبانی تیم بهره‌مند شود.
-
-هدف ما ارائه تجربه‌ای منظم، شفاف و مدیریت‌شده است.
+### You run the bot. We manage the strategy and configurations.
 
 ---
 
-# ⚠️ هشدار مهم درباره ریسک معاملات
+# 💰 Pricing & Subscription
 
-معاملات باینری آپشن دارای ریسک بالایی هستند و ممکن است موجب از دست رفتن بخشی یا تمام سرمایه شوند.
+## 🌍 International Customers
 
-استراتژی مارتینگل نیز می‌تواند در شرایط نامناسب زیان‌ها را به‌شدت افزایش دهد.
+### **$100 USD**
 
-هیچ سود، درصد بازدهی یا نتیجه معاملاتی تضمین‌شده‌ای وجود ندارد. نتایج جلسه آزمایشی نیز تضمین‌کننده عملکرد آینده نیستند.
+One month of bot usage, including team supervision and support.
 
-همیشه با آگاهی از ریسک و سرمایه‌ای که توانایی از دست دادن آن را دارید معامله کنید.
+### What Is Included?
+
+- Dedicated software access
+- Personal activation key
+- Trading session scheduling and management by our team
+- Direct team supervision during scheduled sessions
+- One month of support and assistance
+
+**Before purchasing, you can experience the system through one free trial session.**
+
+After the one-month subscription expires, access must be renewed to continue using the service.
 
 ---
 
-# 📩 ارتباط با ما
+# 🛒 How to Get Started
 
-برای دریافت تست رایگان، هماهنگی جلسه آزمایشی، اطلاع از شرایط خرید و دریافت پشتیبانی، از طریق ایمیل با ما در ارتباط باشید.
+1. Contact us by email.
+2. Request your free trial session.
+3. Schedule a trial session with our team.
+4. Be online at the agreed time and connect to the system.
+5. Observe the trial session under direct team supervision.
+6. If you are satisfied, complete your one-month subscription payment.
+7. After payment confirmation, your dedicated access will be activated.
 
-### ایمیل رسمی فروش و پشتیبانی:
+---
+
+# 🛠️ Team Supervision & Customer Support
+
+One of the key features of TeamWork is direct team supervision during scheduled trading sessions.
+
+Throughout your one-month subscription:
+
+- Our team coordinates trading session schedules.
+- Trading configurations are determined according to the selected strategy.
+- Access and permitted usage duration are managed.
+- Customers can receive guidance and support from our team.
+
+Our goal is to provide an organized, transparent, and managed experience.
+
+---
+
+# ⚠️ Important Risk Disclaimer
+
+Binary options trading involves a high level of risk and may result in the loss of part or all of your investment.
+
+Martingale strategies can significantly increase losses under unfavorable market conditions.
+
+No profits, returns, or trading results are guaranteed. Results observed during a trial session do not guarantee future performance.
+
+Always understand the risks and trade only with money you can afford to lose.
+
+---
+
+# 📩 Contact Us
+
+To request your free trial, schedule a session, learn about purchasing conditions, or receive support, contact us by email.
+
+### Official Sales & Support Email
 
 📧 **arazeskandarian@gmail.com**
 
-**ابتدا تست کنید؛ عملکرد را ببینید؛ سپس تصمیم بگیرید.**
+**Try it first. See the performance. Then decide.**
 
 ---
 
-# 👨‍💻 توسعه‌دهنده و برنامه‌نویس
+# 👨‍💻 Developer & Programmer
 
-**طراحی و برنامه‌نویسی توسط: شهرور اسکندریان**
+**Designed and Developed by: Shahrooz Eskandarian**
 
-با بیش از ۱۰ سال تجربه در زمینه توسعه استراتژی‌های معاملاتی، طراحی سیستم‌های خودکار و تبدیل ایده‌های معاملاتی به ربات‌های نرم‌افزاری.
+With over 10 years of experience in developing trading strategies, designing automated systems, and transforming trading ideas into software robots.
 
-تخصص در طراحی، توسعه و پیاده‌سازی الگوریتم‌های معاملاتی با تمرکز بر اتوماسیون و بهینه‌سازی عملکرد سیستم‌ها.
+Specialized in designing, developing, and implementing trading algorithms with a focus on automation and system performance optimization.
 
 ---
 
 ### PocketOption TeamWork BOT
 
-**Your
+**Your Bot. Our Strategy. TeamWork Makes the Difference.**
+
+© 2026 All Rights Reserved.
+
+An independent software product. Not affiliated with, endorsed by, or officially connected to Pocket Option.
