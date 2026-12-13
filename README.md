@@ -94,7 +94,7 @@ For inquiries, free trial scheduling, and purchases:
 
 ## 👨‍💻 Developer
 
-**Shahrooz Eskandarian**
+**Shahrouz Eskandarian**
 
 Over 10 years of experience in developing trading strategies, designing automated trading systems, and transforming trading ideas into software robots.
 
