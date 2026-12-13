@@ -1,3 +1,9 @@
+# PocketOption TeamWork BOT
+
+🇬🇧 English (Current Page) | 🇮🇷 [Persian Version](README_FA.md)
+
+---
+
 # 🚀 PocketOption TeamWork BOT
 
 ### استراتژی هوشمند | زمان‌بندی دقیق | مدیریت و نظارت تیمی
