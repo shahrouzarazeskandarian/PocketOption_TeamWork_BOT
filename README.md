@@ -1,5 +1,11 @@
 # PocketOption TeamWork BOT
 
+🇬🇧 English | 🇮🇷 [مشاهده نسخه فارسی](README_FA.md)
+
+---
+
+# PocketOption TeamWork BOT
+
 **Your Bot. Our Strategy. TeamWork Makes the Difference.**
 
 PocketOption TeamWork BOT is an automated trading system designed for 1-minute binary options trading.
