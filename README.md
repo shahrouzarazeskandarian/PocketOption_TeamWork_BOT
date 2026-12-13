@@ -67,3 +67,43 @@ A subscription renewal is required after one month.
 1. Contact us by email.
 2. Schedule your free trial session.
 3. Join the session at the agreed time.
+4. Experience the bot under team supervision.
+5. If satisfied, complete your payment.
+6. Receive your activation and access to the service.
+
+## 🛠 Support
+
+One month of technical support and team supervision is included with each subscription.
+
+## ⚠️ Risk Disclaimer
+
+Binary options trading involves a high level of financial risk and may not be suitable for everyone.
+
+- You may lose some or all of your invested capital.
+- Martingale strategies can significantly increase financial losses.
+- No profit or return is guaranteed.
+- Trial results do not guarantee future performance.
+
+Please trade responsibly and never risk money you cannot afford to lose.
+
+## 📧 Contact
+
+For inquiries, free trial scheduling, and purchases:
+
+**Email:** arazeskandarian@gmail.com
+
+## 👨‍💻 Developer
+
+**Shahrooz Eskandarian**
+
+Over 10 years of experience in developing trading strategies, designing automated trading systems, and transforming trading ideas into software robots.
+
+---
+
+**PocketOption TeamWork BOT**
+
+*Your Bot. Our Strategy. TeamWork Makes the Difference.*
+
+© 2026 All Rights Reserved.
+
+**Important:** PocketOption TeamWork BOT is an independent software product. It is not affiliated with, endorsed by, or officially connected to Pocket Option.
