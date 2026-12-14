@@ -1,3 +1,7 @@
+# PocketOption TeamWork BOT 🚀
+
+![Banner 3](assets/FA.png)
+
 # PocketOption TeamWork BOT
 
 🇮🇷 فارسی (صفحه فعلی) | 🇬🇧 [English Version](README.md)
